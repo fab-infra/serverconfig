@@ -16,6 +16,12 @@ extra_repos:
     suites: /
     architectures: amd64
     signed_by: https://dbeaver.io/debs/dbeaver.gpg.key
+  - name: github-cli
+    uris: https://cli.github.com/packages
+    suites: stable
+    components: main
+    architectures: amd64
+    signed_by: https://cli.github.com/packages/githubcli-archive-keyring.gpg
   - name: google-cloud-sdk
     uris: https://packages.cloud.google.com/apt
     suites: cloud-sdk
@@ -44,6 +50,7 @@ extra_packages:
   - filelight
   - filezilla
   - fzf
+  - gh
   - git
   - golang
   - google-cloud-cli
