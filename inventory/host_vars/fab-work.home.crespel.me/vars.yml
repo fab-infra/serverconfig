@@ -47,6 +47,7 @@ extra_packages:
   - code
   - dbeaver-ce
   - deskflow
+  - dos2unix
   - filelight
   - filezilla
   - fzf
@@ -71,6 +72,7 @@ extra_packages:
   - openjdk-21-jdk
   - plasma-wallpapers-addons
   - plasma-workspace-wallpapers
+  - ripgrep
   - sddm-theme-breeze
   - starship
   - terraform
