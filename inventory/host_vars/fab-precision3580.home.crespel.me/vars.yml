@@ -7,6 +7,7 @@ extra_keys:
   - https://rpm.releases.hashicorp.com/gpg
   - https://download.opensuse.org/repositories/home:/sohraun/openSUSE_Slowroll/repodata/repomd.xml.key
   - https://ftp.gwdg.de/pub/linux/misc/packman/suse/openSUSE_Slowroll/repodata/repomd.xml.key
+  - https://download.videolan.org/SuSE/Tumbleweed/repodata/repomd.xml.key
   - https://packages.microsoft.com/keys/microsoft.asc
 extra_repos:
   - name: google-chrome
@@ -21,6 +22,7 @@ extra_repos:
   - name: home_sohraun
     description: sohraun's Home Project
     repo: https://download.opensuse.org/repositories/home:/sohraun/openSUSE_Slowroll/
+    priority: 60
   - name: microsoft
     description: Microsoft Production
     repo: https://packages.microsoft.com/opensuse/16/prod/
@@ -28,6 +30,10 @@ extra_repos:
     description: Packman
     repo: https://ftp.gwdg.de/pub/linux/misc/packman/suse/openSUSE_Slowroll/
     priority: 90
+  - name: vlc
+    description: VideoLAN repo
+    repo: https://download.videolan.org/SuSE/Tumbleweed/
+    priority: 70
   - name: vscode
     description: Visual Studio Code
     repo: https://packages.microsoft.com/yumrepos/vscode
@@ -42,6 +48,7 @@ extra_packages:
   - digikam
   - dislocker
   - dolphin-plugins
+  - dos2unix
   - dotnet-sdk-10.0
   - exif
   - ffmpeg-8
@@ -55,7 +62,6 @@ extra_packages:
   - google-chrome-stable
   - google-cloud-cli
   - gparted
-  - handbrake-gtk
   - heimdall
   - helm
   - inkscape
@@ -65,8 +71,6 @@ extra_packages:
   - keepassxc
   - kio_kamera
   - kmymoney
-  - kodi
-  - kodi.binary-addons-pvr.hts
   - koko
   - krdc
   - krdp6
@@ -76,7 +80,6 @@ extra_packages:
   - libass9
   - libfprint-2-tod1-broadcom
   - libheif-ffmpeg
-  - libheif-HEIF
   - maven
   - myrlyn
   - nextcloud-desktop
@@ -84,7 +87,6 @@ extra_packages:
   - nvidia-compute-utils-G07
   - nvidia-open-driver-G07-signed-kmp-meta
   - nvidia-userspace-meta-G07
-  - obs-studio
   - okteta
   - osc
   - patterns-devel-base-devel_basis
@@ -96,6 +98,7 @@ extra_packages:
   - python313-uv
   - qphotorec
   - rdiff
+  - ripgrep
   - shairport-sync
   - starship
   - steam
@@ -143,6 +146,9 @@ firewall_services:
 flatpaks:
   - app.freelens.Freelens
   - com.discordapp.Discord
+  - com.obsproject.Studio
   - com.usebruno.Bruno
+  - fr.handbrake.ghb
   - md.obsidian.Obsidian
   - org.ferdium.Ferdium
+  - tv.kodi.Kodi
