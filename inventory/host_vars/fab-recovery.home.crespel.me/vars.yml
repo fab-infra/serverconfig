@@ -2,9 +2,10 @@
 extra_keys:
   - https://dl.google.com/linux/linux_signing_key.pub
   - https://packages.cloud.google.com/yum/doc/rpm-package-key.gpg
+  - https://rpm.releases.hashicorp.com/gpg
   - https://download.opensuse.org/repositories/home:/sohraun/16.0/repodata/repomd.xml.key
   - https://ftp.gwdg.de/pub/linux/misc/packman/suse/openSUSE_Leap_16.0/repodata/repomd.xml.key
-  - https://rpm.releases.hashicorp.com/gpg
+  - https://download.videolan.org/SuSE/16.0/repodata/repomd.xml.key
   - https://packages.microsoft.com/keys/microsoft.asc
 extra_repos:
   - name: google-chrome
@@ -13,16 +14,21 @@ extra_repos:
   - name: google-cloud-cli
     description: Google Cloud CLI
     repo: https://packages.cloud.google.com/yum/repos/cloud-sdk-el9-x86_64
+  - name: hashicorp
+    description: Hashicorp Stable
+    repo: https://rpm.releases.hashicorp.com/RHEL/9/x86_64/stable
   - name: home_sohraun
     description: sohraun's Home Project
     repo: https://download.opensuse.org/repositories/home:/sohraun/$releasever/
+    priority: 60
   - name: packman
     description: Packman
     repo: https://ftp.gwdg.de/pub/linux/misc/packman/suse/openSUSE_Leap_$releasever/
     priority: 90
-  - name: hashicorp
-    description: Hashicorp Stable
-    repo: https://rpm.releases.hashicorp.com/RHEL/9/x86_64/stable
+  - name: vlc
+    description: VideoLAN repo
+    repo: https://download.videolan.org/SuSE/$releasever/
+    priority: 70
   - name: vscode
     description: Visual Studio Code
     repo: https://packages.microsoft.com/yumrepos/vscode
@@ -33,28 +39,25 @@ extra_packages:
   - digikam
   - dislocker
   - dolphin-plugins
+  - dos2unix
   - exif
-  - ffmpeg-7
+  - ffmpeg-8
   - filezilla
   - fprintd-pam
+  - fzf
   - gimp
   - git
-  - google-chrome-stable
   - gparted
-  - handbrake-gtk
   - java-21-openjdk-devel
   - keepassxc
   - kio_kamera
   - kmymoney
-  - kodi
-  - kodi.binary-addons-pvr.hts
   - koko
   - krdc
   - krfb
   - libass9
   - libfprint-2-tod1-broadcom
   - libheif-ffmpeg
-  - libheif-HEIF
   - maven
   - myrlyn
   - nextcloud-desktop
@@ -62,7 +65,6 @@ extra_packages:
   - nvidia-compute-utils-G07
   - nvidia-open-driver-G07-signed-kmp-meta
   - nvidia-userspace-meta-G07
-  - obs-studio
   - okteta
   - patterns-devel-base-devel_basis
   - photorec
@@ -70,7 +72,9 @@ extra_packages:
   - pipewire-pulseaudio
   - qphotorec
   - rdiff
+  - ripgrep
   - shairport-sync
+  - starship
   - terraform
   - testdisk
   - tpm2.0-tools
@@ -79,5 +83,3 @@ extra_packages:
   - virtualbox
   - wireshark
   - yakuake
-flatpaks:
-  - org.ferdium.Ferdium
