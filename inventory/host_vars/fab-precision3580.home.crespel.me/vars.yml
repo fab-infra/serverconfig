@@ -42,6 +42,7 @@ extra_packages:
   - ansible-lint
   - ant
   - audacity
+  - aws-cli
   - code
   - darktable
   - deskflow
@@ -88,9 +89,12 @@ extra_packages:
   - nvidia-open-driver-G07-signed-kmp-meta
   - nvidia-userspace-meta-G07
   - okteta
+  - opentofu
   - osc
   - patterns-devel-base-devel_basis
   - patterns-devel-base-devel_basis-32bit
+  - patterns-server-kvm_server
+  - patterns-server-kvm_tools
   - photorec
   - php-composer2
   - pipewire-pulseaudio
@@ -103,6 +107,7 @@ extra_packages:
   - starship
   - steam
   - sunshine
+  - tcpdump
   - terraform
   - testdisk
   - tpm2.0-tools
