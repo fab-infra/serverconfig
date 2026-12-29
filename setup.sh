@@ -27,6 +27,7 @@ fi
 
 # Run playbook
 pushd "$SCRIPT_DIR" >/dev/null 2>&1
+ansible-galaxy collection install -r "collections/requirements.yml" --no-deps
 ansible-playbook -i "inventory" -c "local" -l "$INVENTORY_HOSTNAME" "$@" "serverconfig.yml"
 RET=$?
 popd >/dev/null 2>&1
